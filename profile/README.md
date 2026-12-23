@@ -51,7 +51,7 @@ Together, these environments form a complete platform for infrastructure enginee
 
 | Repository | Description |
 |------------|-------------|
-| **ansible-inventory-deevnet** | Central inventory for platform infrastructure — contains `dvntm/` and `dvnt/` directories for each environment. Tenant applications maintain their own inventories to avoid tight coupling. |
+| **ansible-inventory-deevnet.mobile** | The mobile site's inventory for platform infrastructure. Each site has its own inventory repository; the home site's, `ansible-inventory-deevnet.home`, is private. Tenant applications maintain their own inventories to avoid tight coupling. |
 
 ### Ansible Collections
 
